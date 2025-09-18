@@ -1,0 +1,8 @@
+.a_container {
+	box-sizing: border-box;
+
+	&__child {
+		box-sizing: border-box;
+		width: 100%;
+	}
+}

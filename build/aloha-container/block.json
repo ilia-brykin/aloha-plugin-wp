@@ -1,0 +1,49 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "create-block/aloha-container",
+  "version": "0.1.0",
+  "title": "Aloha Container",
+  "category": "layout",
+  "icon": "layout",
+  "description": "Flexible wrapper with an inner container for nested blocks.",
+  "textdomain": "aloha-plugin-wp",
+  "supports": {
+    "html": false,
+    "align": [
+      "wide",
+      "full"
+    ],
+    "anchor": true,
+    "spacing": {
+      "margin": true,
+      "padding": true
+    },
+    "color": {
+      "background": true,
+      "text": true
+    }
+  },
+  "attributes": {
+    "containerClass": {
+      "type": "string",
+      "default": ""
+    },
+    "containerStyle": {
+      "type": "string",
+      "default": ""
+    },
+    "childClass": {
+      "type": "string",
+      "default": ""
+    },
+    "childStyle": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "render": "file:./render.php"
+}

@@ -10,10 +10,7 @@
 	"textdomain": "aloha-plugin-wp",
 	"supports": {
 		"html": true,
-		"align": [
-			"wide",
-			"full"
-		],
+		"align": [ "wide", "full" ],
 		"anchor": true,
 		"spacing": {
 			"margin": true,
@@ -47,4 +44,3 @@
 	"style": "file:./style-index.css",
 	"render": "file:./render.php"
 }
-

@@ -36,7 +36,8 @@ const styleStringToObject = ( styleString = '' ) => {
 };
 
 export default function Edit( { attributes, setAttributes } ) {
-	const { containerClass, containerStyle, childClass, childStyle } = attributes;
+	const { containerClass, containerStyle, childClass, childStyle } =
+		attributes;
 
 	const mergedContainerClass = [ blockClassName, containerClass ]
 		.filter( Boolean )
@@ -56,34 +57,60 @@ export default function Edit( { attributes, setAttributes } ) {
 			<InspectorControls>
 				<PanelBody title={ __( 'Container', 'aloha-plugin-wp' ) }>
 					<TextControl
-						label={ __( 'Additional container classes', 'aloha-plugin-wp' ) }
+						label={ __(
+							'Additional container classes',
+							'aloha-plugin-wp'
+						) }
 						value={ containerClass }
-						onChange={ ( value ) => setAttributes( { containerClass: value } ) }
-						help={ __( 'Separate multiple classes with spaces.', 'aloha-plugin-wp' ) }
+						onChange={ ( value ) =>
+							setAttributes( { containerClass: value } )
+						}
+						help={ __(
+							'Separate multiple classes with spaces.',
+							'aloha-plugin-wp'
+						) }
 					/>
 					<TextareaControl
-						label={ __( 'Container inline styles', 'aloha-plugin-wp' ) }
+						label={ __(
+							'Container inline styles',
+							'aloha-plugin-wp'
+						) }
 						value={ containerStyle }
-						onChange={ ( value ) => setAttributes( { containerStyle: value } ) }
+						onChange={ ( value ) =>
+							setAttributes( { containerStyle: value } )
+						}
 						help={ __(
-							"Example: background-color: #f0f0f0; padding: 20px;",
+							'Example: background-color: #f0f0f0; padding: 20px;',
 							'aloha-plugin-wp'
 						) }
 					/>
 				</PanelBody>
-				<PanelBody title={ __( 'Child container', 'aloha-plugin-wp' ) } initialOpen={ false }>
+				<PanelBody
+					title={ __( 'Child container', 'aloha-plugin-wp' ) }
+					initialOpen={ false }
+				>
 					<TextControl
-						label={ __( 'Additional child classes', 'aloha-plugin-wp' ) }
+						label={ __(
+							'Additional child classes',
+							'aloha-plugin-wp'
+						) }
 						value={ childClass }
-						onChange={ ( value ) => setAttributes( { childClass: value } ) }
-						help={ __( 'Separate multiple classes with spaces.', 'aloha-plugin-wp' ) }
+						onChange={ ( value ) =>
+							setAttributes( { childClass: value } )
+						}
+						help={ __(
+							'Separate multiple classes with spaces.',
+							'aloha-plugin-wp'
+						) }
 					/>
 					<TextareaControl
 						label={ __( 'Child inline styles', 'aloha-plugin-wp' ) }
 						value={ childStyle }
-						onChange={ ( value ) => setAttributes( { childStyle: value } ) }
+						onChange={ ( value ) =>
+							setAttributes( { childStyle: value } )
+						}
 						help={ __(
-							"Example: max-width: 960px; margin: 0 auto;",
+							'Example: max-width: 960px; margin: 0 auto;',
 							'aloha-plugin-wp'
 						) }
 					/>

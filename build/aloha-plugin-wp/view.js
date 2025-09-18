@@ -1,0 +1,1 @@
+console.log("Hello World! (from create-block-aloha-plugin-wp block)");

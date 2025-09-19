@@ -102,6 +102,7 @@ export default function Edit( { attributes, setAttributes } ) {
 				</Popover>
 			)}
 			<div { ...containerProps }>
+				<div className="a_editor_div__label">Aloha Container</div>
 				<div
 					{ ...childProps }
 				>

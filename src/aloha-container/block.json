@@ -9,7 +9,7 @@
 	"description": "Flexible wrapper with an inner container for nested blocks.",
 	"textdomain": "aloha-plugin-wp",
 	"supports": {
-		"html": true,
+		"html": false,
 		"align": [ "wide", "full" ],
 		"anchor": true,
 		"spacing": {

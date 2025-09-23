@@ -15,4 +15,8 @@
 	transform: translateY(-100%);
 	font-style: italic;
 	color: green;
+	max-width: 100%;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
 }

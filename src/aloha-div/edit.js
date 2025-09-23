@@ -75,7 +75,10 @@ export default function Edit( { attributes, setAttributes } ) {
 				</Popover>
 			)}
 			<div { ...divProps }>
-				<div className="a_editor_div__label">Aloha div: "{ classDiv }"</div>
+				<div
+					className="a_editor_div__label"
+					title={classDiv}
+				>Aloha div: "{ classDiv }"</div>
 				<InnerBlocks />
 			</div>
 		</>
